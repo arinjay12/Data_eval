@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Local data pulled from sources (never commit vendor data)
+*.zip
+*_out.json
+prowess_out.json
+boardmeet_out.json
+
+# Batch files / credentials — keep vendor artifacts and secrets out
+Board_Meeting_Dates_Purpose.json
+Profitability.json
+.env
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
